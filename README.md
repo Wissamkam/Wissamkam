@@ -1,6 +1,6 @@
 # Wissam Kamrach
 
-**Data Engineer / Data Analyst** à Paris. Élève ingénieur à l'EILCO (Data Science & IA) et alternant BI / Data dans l'équipe Risque de crédit de la Société Générale.
+**Data Engineer / Data Analyst** à Paris. Élève ingénieur à l'EILCO (Data Science & IA).
 
 - Modélisation de données : modèles en étoile, SSAS Tabular, Databricks
 - Reporting : Power BI, DAX, SQL
